@@ -23,13 +23,15 @@
 hs_err_pid*
 replay_pid*
 
-# Spring Boot and Gradle configuration
+# Spring Boot and Maven configuration
 HELP.md
-.gradle
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Legacy Gradle build artifacts
+.gradle/
 build/
-!gradle/wrapper/gradle-wrapper.jar
-!**/src/main/**/build/
-!**/src/test/**/build/
 
 ### STS ###
 .apt_generated
