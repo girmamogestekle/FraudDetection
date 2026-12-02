@@ -6,10 +6,10 @@ import org.springframework.data.mongodb.config.EnableMongoAuditing;
 
 @SpringBootApplication
 @EnableMongoAuditing
-public class Fraud {
+public class FraudApplication {
     
     public static void main(String[] args) {
-        SpringApplication.run(Fraud.class, args);
+        SpringApplication.run(FraudApplication.class, args);
     }
     
 }
