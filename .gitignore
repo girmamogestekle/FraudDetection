@@ -1,6 +1,9 @@
 # Compiled class file
 *.class
 
+# Add Credentials YML File
+credentials.yml
+
 # Log file
 *.log
 
