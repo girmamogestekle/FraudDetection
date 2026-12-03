@@ -1,4 +1,4 @@
-package com.application.fraud.domain.entity;
+package com.fraud.domain.entities;
 
 import lombok.*;
 import org.springframework.data.annotation.CreatedDate;
@@ -13,7 +13,7 @@ import java.util.Date;
 @NoArgsConstructor
 @Getter
 @Setter
-public class FraudEntity {
+public class Fraud {
 
     @Id
     @Field(name = "id")

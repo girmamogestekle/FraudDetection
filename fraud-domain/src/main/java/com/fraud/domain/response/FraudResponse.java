@@ -1,4 +1,4 @@
-package com.application.fraud.domain.response;
+package com.fraud.domain.response;
 
 import lombok.Getter;
 import lombok.Setter;
